@@ -1,4 +1,4 @@
-# Evidências do laboratório
+# Evidências
 
 Capturas originais selecionadas para documentar os experimentos realizados nas máquinas virtuais próprias, em rede Host-Only.
 
