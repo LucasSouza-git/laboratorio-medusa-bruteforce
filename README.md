@@ -1,4 +1,4 @@
-# Laboratório de auditoria de autenticação com Medusa
+# Auditoria de autenticação com Medusa
 
 Projeto prático desenvolvido para o desafio de cibersegurança da DIO, com foco em testes controlados de autenticação em FTP, aplicações web e SMB, análise de resultados e medidas de prevenção.
 
