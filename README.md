@@ -168,9 +168,14 @@ Os controles são propostas defensivas; não foram implementados nem avaliados e
 
 ## Evidências e publicação
 
-As capturas foram organizadas durante o desenvolvimento. Para uma publicação enxuta, recomenda-se selecionar os registros de rede, portas e versões, resultado FTP e seus logs, requisição e resultado DVWA, cadastro das contas e resultado SMB.
+A pasta [images/](images/) reúne as 31 capturas do laboratório, organizadas em um índice por etapa. As evidências principais podem ser consultadas diretamente:
 
-As wordlists originais e as capturas que exibem credenciais ou identificadores de sessão não são incluídas nesta versão pública. As listas possuíam três entradas no FTP, três no DVWA e uma senha para três contas no SMB. Essa estrutura permite interpretar os resultados sem divulgar os valores utilizados. Antes de anexar qualquer evidência, devem ser ocultados senhas, cookies, identificadores de sessão e outros dados desnecessários.
+- [Configuração Host-Only](images/04-configuracao-host-only.webp) e [identificação de serviços](images/17-nmap-identificacao-servicos.webp).
+- FTP: [resultado Medusa](images/22-medusa-auditoria-ftp.png) e [logs do servidor](images/23A-analise-logs-ftp.png).
+- DVWA: [painel inicial](images/25-dvwa-painel-inicial.png), [requisição HTTP](images/27-dvwa-requisicao-http.png) e [resultado Medusa](images/28-medusa-auditoria-dvwa.png).
+- SMB: [contas de teste](images/29-usuarios-smb.png) e [resultado Medusa](images/30-medusa-password-spraying-smb.png).
+
+Cinco capturas tiveram exclusivamente os valores de autenticação ocultados com tarjas opacas para publicação; as originais foram preservadas. As wordlists originais e os identificadores de sessão não são divulgados. As listas continham três entradas no FTP, três no DVWA e uma senha para três contas no SMB. Os resultados relatados e suas limitações permanecem inalterados.
 
 ## Conclusão
 
